@@ -1,0 +1,15 @@
+build/
+*.o
+*.exe
+# *.log
+*.user
+*.DS_Store
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+commands.txt
+.env
+CMakeCache.txt
+compilation.txt
+test_db
+CMakeFiles/
