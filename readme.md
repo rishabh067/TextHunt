@@ -39,8 +39,6 @@ ensuring durability and consistency across restarts.
 
 
 <br>
-<br>
-<br>
 
 # Request Flow Architecture
 
